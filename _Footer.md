@@ -1,0 +1,1 @@
+Shaping the platform, one line of code at the same time
